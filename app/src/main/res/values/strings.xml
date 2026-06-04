@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">FUUAST Isb</string>
+    <string name="university_full">Federal Urdu University of Arts, Science &amp; Technology</string>
+    <string name="university_short">FUUAST Islamabad</string>
+    <string name="address">Kuri Road Islamabad, 45570, Pakistan</string>
+    <string name="phone">+92-9252861-64</string>
+    <string name="website">www.fuuastisb.edu.pk</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_programs">Programs</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_transport">Transport</string>
+    <string name="nav_contact">Contact</string>
+</resources>

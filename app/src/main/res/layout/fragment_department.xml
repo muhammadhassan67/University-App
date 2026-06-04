@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/light_gray">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/fuuast_green"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🏛️  Departments"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Faculty of Computing -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  FACULTY OF COMPUTING &amp; ENGINEERING"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_gray"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="4dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@color/white">
+
+                    <LinearLayout android:id="@+id/deptSoftwareEngineering"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="SE" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Software Engineering"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptAI"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="AI" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Artificial Intelligence"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptCS"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="CS" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Computer Science"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptEE"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="EE" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Electrical Engineering"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Faculty of Management -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  FACULTY OF MANAGEMENT SCIENCES"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_gray"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="4dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@color/white">
+
+                    <LinearLayout android:id="@+id/deptBA"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="BA" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Business Administration"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptEconomics"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="EC" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Economics"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptCommerce"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="COM" android:textColor="@color/white" android:textSize="10sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Commerce"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Faculty of Arts -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  FACULTY OF ARTS &amp; SOCIAL SCIENCES"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_gray"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="4dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@color/white">
+
+                    <LinearLayout android:id="@+id/deptEnglish"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="EN" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="English"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptIR"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="IR" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="International Relations"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptMassCom"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="MC" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Mass Communication"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptIslamicStudies"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="IS" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Islamic Studies"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptUrdu"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="UR" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Urdu"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Faculty of Science -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  FACULTY OF SCIENCE"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_gray"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="4dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@color/white">
+
+                    <LinearLayout android:id="@+id/deptPharmacy"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="PH" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Pharmacy"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptMaths"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="MTH" android:textColor="@color/white" android:textSize="10sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Mathematics"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptPhysics"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="PHY" android:textColor="@color/white" android:textSize="10sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Physics"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:id="@+id/deptStatistics"
+                        android:layout_width="match_parent" android:layout_height="60dp"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true" android:focusable="true">
+                        <LinearLayout android:layout_width="40dp" android:layout_height="40dp"
+                            android:background="@color/fuuast_green" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="STA" android:textColor="@color/white" android:textSize="10sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="12dp"
+                            android:text="Statistics"
+                            android:textSize="14sp" android:textColor="@color/text_dark" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="›" android:textSize="22sp" android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

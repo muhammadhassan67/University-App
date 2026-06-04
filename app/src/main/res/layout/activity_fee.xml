@@ -1,0 +1,808 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/light_gray">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/fuuast_green"
+        android:padding="16dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💳  Fee Structure"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Spring 2025 — Islamabad Campus"
+                android:textColor="@color/fuuast_gold"
+                android:textSize="12sp"
+                android:layout_marginTop="3dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- ══════════════════════════════════════
+                 UNDERGRADUATE 4 YEAR
+            ══════════════════════════════════════ -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  UNDERGRADUATE — 4 YEAR PROGRAMS"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_gray"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="4dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@color/white">
+
+                    <!-- Table Header -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/fuuast_green"
+                        android:padding="10dp"
+                        android:orientation="horizontal">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="3" android:text="Program"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="1st Sem"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="2nd+"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold" android:gravity="end"/>
+                    </LinearLayout>
+
+                    <!-- Rows -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Physics" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BBA Business Administration" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Commerce" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Computer Science" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Economics" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Economics &amp; Data Science" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="55,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="55,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Economics &amp; Finance" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Computer Engineering" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS English" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS International Relations" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Islamic Studies" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Mass Communication" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Mathematical Sciences" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="70,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="70,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Software Engineering" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Artificial Intelligence" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Urdu" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- ══════════════════════════════════════
+                 UNDERGRADUATE 3RD YEAR
+            ══════════════════════════════════════ -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  UNDERGRADUATE — 3RD YEAR (2 YEAR) PROGRAMS"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_gray"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="4dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@color/white">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/fuuast_green"
+                        android:padding="10dp"
+                        android:orientation="horizontal">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="3" android:text="Program"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="5th Sem"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="6th+"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold" android:gravity="end"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BBA Business Administration" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Commerce" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Computer Science" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Economics" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Economics &amp; Finance" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS English" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS International Relations" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Islamic Studies" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Mass Communication" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="BS Urdu" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- ══════════════════════════════════════
+                 ADP 2 YEAR
+            ══════════════════════════════════════ -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  ADP — 2 YEAR PROGRAMS"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_gray"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="4dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@color/white">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/fuuast_green"
+                        android:padding="10dp"
+                        android:orientation="horizontal">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="3" android:text="Program"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="1st Sem"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="2nd+"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold" android:gravity="end"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Physics" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Business Administration" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Commerce" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Computer Science" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Economics" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Economics &amp; Data Science" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="55,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="55,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Economics &amp; Finance" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP English" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP International Relations" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Islamic Studies" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Mass Communication" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Mathematical Sciences" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="70,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="70,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Software Engineering" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Artificial Intelligence" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="75,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="ADP Urdu" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="50,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- ══════════════════════════════════════
+                 POSTGRADUATE
+            ══════════════════════════════════════ -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  POSTGRADUATE PROGRAMS"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_gray"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="4dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@color/white">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/fuuast_green"
+                        android:padding="10dp"
+                        android:orientation="horizontal">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="3" android:text="Program"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="1st Sem"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="2nd+"
+                            android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold" android:gravity="end"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="M.Phil Physics" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="MBA Business Administration" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="MS Business Administration" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="PhD Business Administration" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="98,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="98,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="MS Computer Science" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="PhD Computer Science" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="M.Phil Economics" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="PhD Economics" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="MS Electrical Engineering" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="PhD Electrical Engineering" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp" android:background="#F9F9F9">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="M.Phil Islamic Studies" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:padding="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+                            android:text="M.Phil Mathematics" android:textSize="13sp" android:textColor="@color/text_dark"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:text="80,000" android:textSize="13sp" android:textColor="@color/fuuast_green" android:gravity="end"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

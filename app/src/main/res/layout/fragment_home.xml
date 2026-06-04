@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/light_gray">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/fuuast_green"
+        android:gravity="center_vertical"
+        android:padding="14dp"
+        android:orientation="horizontal">
+        <ImageView
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:src="@drawable/fuuast_logo"
+            android:scaleType="fitCenter"
+            android:background="#33FFFFFF"
+            android:padding="4dp"/>
+        <LinearLayout
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="FUUAST Islamabad" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Federal Urdu University Of Arts, Sciences and Technology" android:textColor="@color/fuuast_gold" android:textSize="11sp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Notice Banner -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_margin="10dp" app:cardCornerRadius="8dp" app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@color/fuuast_gold" android:padding="12dp"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="📢" android:textSize="18sp"/>
+                    <LinearLayout
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="8dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Latest Notice" android:textColor="@color/fuuast_green_dark"
+                            android:textSize="11sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Course Registration Spring 2026 is in progress!"
+                            android:textColor="@color/text_dark" android:textSize="12sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Quick Access Title -->
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Quick Access" android:textSize="16sp" android:textStyle="bold"
+                android:textColor="@color/text_dark" android:layout_marginStart="12dp"
+                android:layout_marginTop="4dp" android:layout_marginBottom="6dp"/>
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:paddingStart="8dp" android:paddingEnd="8dp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardResults"
+                    android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_weight="1" android:layout_margin="5dp"
+                    app:cardCornerRadius="10dp" app:cardElevation="4dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:gravity="center" android:orientation="vertical" android:background="@color/white">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="📊" android:textSize="26sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Results" android:textSize="13sp" android:textStyle="bold"
+                            android:textColor="@color/fuuast_green" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardAdmission"
+                    android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_weight="1" android:layout_margin="5dp"
+                    app:cardCornerRadius="10dp" app:cardElevation="4dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:gravity="center" android:orientation="vertical" android:background="@color/white">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="🎓" android:textSize="26sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Admission" android:textSize="13sp" android:textStyle="bold"
+                            android:textColor="@color/fuuast_green" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardFee"
+                    android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_weight="1" android:layout_margin="5dp"
+                    app:cardCornerRadius="10dp" app:cardElevation="4dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:gravity="center" android:orientation="vertical" android:background="@color/white">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="💳" android:textSize="26sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Fee Info" android:textSize="13sp" android:textStyle="bold"
+                            android:textColor="@color/fuuast_green" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:paddingStart="8dp" android:paddingEnd="8dp"
+                android:layout_marginBottom="10dp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardTransport"
+                    android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_weight="1" android:layout_margin="5dp"
+                    app:cardCornerRadius="10dp" app:cardElevation="4dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:gravity="center" android:orientation="vertical" android:background="@color/white">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="🚌" android:textSize="26sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Transport" android:textSize="13sp" android:textStyle="bold"
+                            android:textColor="@color/fuuast_green" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardNotice"
+                    android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_weight="1" android:layout_margin="5dp"
+                    app:cardCornerRadius="10dp" app:cardElevation="4dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:gravity="center" android:orientation="vertical" android:background="@color/white">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="📋" android:textSize="26sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Notice Board" android:textSize="13sp" android:textStyle="bold"
+                            android:textColor="@color/fuuast_green" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardForms"
+                    android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_weight="1" android:layout_margin="5dp"
+                    app:cardCornerRadius="10dp" app:cardElevation="4dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:gravity="center" android:orientation="vertical" android:background="@color/white">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="📝" android:textSize="26sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Forms" android:textSize="13sp" android:textStyle="bold"
+                            android:textColor="@color/fuuast_green" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+            <!-- Row 3 -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:paddingStart="8dp" android:paddingEnd="8dp"
+                android:layout_marginBottom="10dp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardDepartments"
+                    android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_weight="1" android:layout_margin="5dp"
+                    app:cardCornerRadius="10dp" app:cardElevation="4dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:gravity="center" android:orientation="vertical" android:background="@color/white">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="🏛️" android:textSize="26sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Departments" android:textSize="13sp" android:textStyle="bold"
+                            android:textColor="@color/fuuast_green" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardEligibility"
+                    android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_weight="1" android:layout_margin="5dp"
+                    app:cardCornerRadius="10dp" app:cardElevation="4dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:gravity="center" android:orientation="vertical" android:background="@color/white">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="✅" android:textSize="26sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Eligibility" android:textSize="13sp" android:textStyle="bold"
+                            android:textColor="@color/fuuast_green" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardCourseOutline"
+                    android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_weight="1" android:layout_margin="5dp"
+                    app:cardCornerRadius="10dp" app:cardElevation="4dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                        android:gravity="center" android:orientation="vertical" android:background="@color/white">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="📚" android:textSize="26sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Course Outline" android:textSize="12sp" android:textStyle="bold"
+                            android:textColor="@color/fuuast_green" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+            <!-- VC Card -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardVC"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_margin="10dp" app:cardCornerRadius="8dp" app:cardElevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp"
+                    android:background="@color/fuuast_green">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Vice Chancellor" android:textColor="@color/fuuast_gold"
+                        android:textSize="12sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Prof. Dr. Zabta Khan Shinwari" android:textColor="@color/white"
+                        android:textSize="15sp" android:textStyle="bold" android:layout_marginTop="4dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="T.I, S.I, UNESCO Laureate" android:textColor="#BBFFFFFF"
+                        android:textSize="12sp" android:layout_marginTop="2dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <View android:layout_width="match_parent" android:layout_height="16dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

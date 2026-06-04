@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/programsFragment"
+        android:icon="@drawable/ic_programs"
+        android:title="Programs" />
+
+    <item
+        android:id="@+id/servicesFragment"
+        android:icon="@drawable/ic_services"
+        android:title="Services" />
+
+    <item
+        android:id="@+id/transportFragment"
+        android:icon="@drawable/ic_transport"
+        android:title="Transport" />
+
+    <item
+        android:id="@+id/contactFragment"
+        android:icon="@drawable/ic_contact"
+        android:title="Contact" />
+
+</menu>

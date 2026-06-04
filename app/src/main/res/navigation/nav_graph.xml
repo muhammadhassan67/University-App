@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.fuuastapp.HomeFragment"
+        android:label="Home"
+        app:enterAnim="@anim/fade_in"
+        app:exitAnim="@anim/slide_out_left"
+        app:popEnterAnim="@anim/slide_in_right"
+        app:popExitAnim="@anim/fade_in"/>
+
+    <fragment
+        android:id="@+id/departmentFragment"
+        android:name="com.example.fuuastapp.DepartmentFragment"
+        android:label="Departments"
+        app:enterAnim="@anim/slide_in_right"
+        app:exitAnim="@anim/slide_out_left"
+        app:popEnterAnim="@anim/slide_in_right"
+        app:popExitAnim="@anim/slide_out_left"/>
+
+    <fragment
+        android:id="@+id/programsFragment"
+        android:name="com.example.fuuastapp.ProgramsFragment"
+        android:label="Programs"
+        app:enterAnim="@anim/slide_in_right"
+        app:exitAnim="@anim/slide_out_left"
+        app:popEnterAnim="@anim/slide_in_right"
+        app:popExitAnim="@anim/slide_out_left"/>
+
+    <fragment
+        android:id="@+id/servicesFragment"
+        android:name="com.example.fuuastapp.ServicesFragment"
+        android:label="Services"
+        app:enterAnim="@anim/slide_in_right"
+        app:exitAnim="@anim/slide_out_left"
+        app:popEnterAnim="@anim/slide_in_right"
+        app:popExitAnim="@anim/slide_out_left"/>
+
+    <fragment
+        android:id="@+id/transportFragment"
+        android:name="com.example.fuuastapp.TransportFragment"
+        android:label="Transport"
+        app:enterAnim="@anim/slide_in_right"
+        app:exitAnim="@anim/slide_out_left"
+        app:popEnterAnim="@anim/slide_in_right"
+        app:popExitAnim="@anim/slide_out_left"/>
+
+    <fragment
+        android:id="@+id/contactFragment"
+        android:name="com.example.fuuastapp.ContactFragment"
+        android:label="Contact"
+        app:enterAnim="@anim/slide_in_right"
+        app:exitAnim="@anim/slide_out_left"
+        app:popEnterAnim="@anim/slide_in_right"
+        app:popExitAnim="@anim/slide_out_left"/>
+
+    <fragment
+        android:id="@+id/departmentDetailFragment"
+        android:name="com.example.fuuastapp.DepartmentDetailFragment"
+        android:label="Department Detail"
+        app:enterAnim="@anim/slide_in_right"
+        app:exitAnim="@anim/slide_out_left"
+        app:popEnterAnim="@anim/slide_in_right"
+        app:popExitAnim="@anim/slide_out_left">
+        <argument
+            android:name="departmentId"
+            app:argType="integer" />
+    </fragment>
+
+</navigation>

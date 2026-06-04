@@ -1,0 +1,17 @@
+<resources>
+    <style name="Theme.FUUASTIsb" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/fuuast_green_light</item>
+        <item name="colorPrimaryVariant">@color/fuuast_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/fuuast_gold</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/fuuast_green_dark</item>
+        <item name="android:windowBackground">#121212</item>
+    </style>
+
+    <style name="Theme.FUUASTIsb.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/fuuast_green_dark</item>
+        <item name="android:statusBarColor">@color/fuuast_green_dark</item>
+        <item name="android:navigationBarColor">@color/fuuast_green_dark</item>
+    </style>
+</resources>
